@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+*.pyc
+ckpts_*/
+*.log
+plots/
+*.tar.gz
+.ipynb_checkpoints/
